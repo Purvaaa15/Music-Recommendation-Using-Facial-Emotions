@@ -1,0 +1,204 @@
+/* face-detection.css */
+
+/* Reset styles */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* Main styles */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.container {
+    margin-top: 50px;
+}
+
+.align-top {
+    align-items: flex-start;
+}
+
+/* Form control styles */
+.form-control {
+    margin-bottom: 10px;
+}
+
+/* Switch styles */
+.form-switch {
+    display: inline-block;
+    cursor: pointer;
+}
+
+.form-switch input {
+    display: none;
+}
+
+.form-switch i {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 20px;
+    background-color: #e4e7ea;
+    border-radius: 20px;
+    vertical-align: middle;
+    transition: background-color 0.3s;
+}
+
+.form-switch i::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    background-color: #fff;
+    border-radius: 50%;
+    transition: left 0.3s;
+}
+
+.form-switch input:checked + i {
+    background-color: #4dbd74;
+}
+
+.form-switch input:checked + i::before {
+    left: 20px;
+}
+
+/* Disabled switch styles */
+.form-switch.disabled input {
+    cursor: not-allowed;
+}
+
+.form-switch.disabled i {
+    opacity: 0.5;
+}
+
+/* Button styles */
+#recommendation-btn {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#recommendation-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Video container styles */
+#video-container {
+    position: relative;
+}
+
+#webcam {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* Loading spinner styles */
+.loading {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.loading .spinner-border {
+    color: #007bff;
+}
+
+/* Error message styles */
+#errorMsg {
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Detected emotion styles */
+#emotion {
+    margin-top: 10px;
+}
+
+/* Hover effect on everything */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on form switch label */
+.form-switch label:hover {
+    opacity: 0.8;
+}
+
+/* Hover effect on button */
+#recommendation-btn:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Hover effect on video container */
+#video-container:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover effect on error message */
+#errorMsg:hover {
+    opacity: 0.8;
+}
+
+
+/* Hover effect on everything */
+* {
+    transition: all 0.3s ease;
+}
+
+/* Hover effect on form switch label */
+.form-switch label:hover {
+    opacity: 0.8;
+}
+
+/* Hover effect on button */
+#recommendation-btn:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Hover effect on video container */
+#video-container:hover {
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Hover effect on error message */
+#errorMsg:hover {
+    opacity: 0.8;
+}
+
+/* Change background color on hover */
+body:hover {
+    background-color: #f0f0f0;
+}
+
+/* Additional styles can be added as needed */
